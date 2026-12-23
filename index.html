@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a08">
+  <meta name="description" content="AURELLE — The Radiance Serum. A new dimension of radiance.">
+  <title>AURELLE — The Radiance Serum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="wordmark" href="#top" aria-label="Aurelle home">AURELLE<span>®</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#experience">Experience</a><a href="#formula">Formula</a><a href="#ingredients">Ingredients</a><a href="#product">Product</a>
+    </nav>
+    <a class="nav-cta" href="#product">Discover the serum <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="experience">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE ART OF LUMINOSITY</p>
+        <h1>A new dimension<br>of <em>radiance.</em></h1>
+        <p class="hero-desc">Meet the next chapter in your skin ritual.<br>A luminous formula, distilled to its essence.</p>
+        <a class="round-link" href="#formula"><span>Explore<br>the experience</span><b>↘</b></a>
+      </div>
+      <div class="hero-product">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-canvas" id="hero-canvas" aria-label="Interactive 3D AURELLE serum bottle"></div>
+        <div class="hero-index">01 <span>/</span> THE RADIANCE SERUM</div>
+        <div class="hero-side-note">FORMULATED FOR<br>THE LIGHT WITHIN</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 — 05</span></div>
+      <div class="hero-stamp">A / R<br><small>LABORATORY<br>OF LIGHT</small></div>
+    </section>
+
+    <section class="manifesto section-pad" id="formula">
+      <div class="section-kicker">AURELLE / 001 <span>—</span> THE ESSENCE</div>
+      <div class="manifesto-grid">
+        <p class="manifesto-label">BEYOND THE<br>ORDINARY.</p>
+        <h2>Not simply a serum.<br>A <em>study in light.</em></h2>
+        <p class="manifesto-text">An imagined balance of potent-feeling ingredients and sensorial textures, composed as an invitation to experience radiance differently.</p>
+      </div>
+      <div class="essence-visual">
+        <div class="liquid-orb orb-a"></div><div class="liquid-orb orb-b"></div><div class="liquid-orb orb-c"></div>
+        <div class="essence-caption"><span>01 / THE ESSENCE</span><span>GOLDEN HOUR, HELD IN A DROP.</span></div>
+      </div>
+    </section>
+
+    <section class="reveal-section section-pad">
+      <div class="reveal-heading"><p class="eyebrow">A CLOSER PERSPECTIVE</p><h2>Move closer.<br><em>Discover the essence.</em></h2><p>Move your cursor or touch the image to uncover the world within.</p></div>
+      <div class="reveal-stage" id="reveal-stage">
+        <div class="reveal-layer reveal-base"><div class="reveal-bottle"><div class="mini-cap"></div><div class="mini-neck"></div><div class="mini-glass"><span>AURELLE</span><small>RADIANCE SERUM</small></div></div><span class="reveal-label">THE OUTER FORM</span></div>
+        <div class="reveal-layer reveal-hidden"><div class="macro-shape shape-one"></div><div class="macro-shape shape-two"></div><div class="macro-shape shape-three"></div><div class="macro-copy">A universe<br>in every drop.</div><span class="reveal-label">THE INNER WORLD</span></div>
+        <div class="reveal-mask" id="reveal-mask"></div>
+        <div class="reveal-crosshair" id="reveal-crosshair">+</div>
+      </div>
+    </section>
+
+    <section class="ingredients section-pad" id="ingredients">
+      <div class="ingredients-top"><div><p class="eyebrow">THE FORMULA / 03 ELEMENTS</p><h2>Nature, meet<br><em>precision.</em></h2></div><p class="ingredient-intro">Three imagined pillars of the AURELLE concept. Select an element to enter its atmosphere.</p></div>
+      <div class="ingredient-lab" id="ingredient-lab" data-active="vitamin">
+        <div class="ingredient-visual">
+          <div class="lab-ring ring-a"></div><div class="lab-ring ring-b"></div>
+          <div class="ingredient-art art-vitamin"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="ingredient-art art-hyaluronic"><i></i><i></i><i></i><i></i></div>
+          <div class="ingredient-art art-botanical"><i></i><i></i><i></i></div>
+          <div class="lab-center">A<span>✳</span></div>
+          <div class="lab-coordinate">FORMULA STUDY<br>NO. 00<span id="lab-number">1</span></div>
+        </div>
+        <div class="ingredient-info">
+          <div class="ingredient-tabs" role="tablist" aria-label="Select ingredient">
+            <button class="ingredient-tab active" data-ingredient="vitamin" role="tab" aria-selected="true">01 <span>Vitamin C</span><b>↗</b></button>
+            <button class="ingredient-tab" data-ingredient="hyaluronic" role="tab" aria-selected="false">02 <span>Hyaluronic Acid</span><b>↗</b></button>
+            <button class="ingredient-tab" data-ingredient="botanical" role="tab" aria-selected="false">03 <span>Botanical Extracts</span><b>↗</b></button>
+          </div>
+          <div class="ingredient-description" aria-live="polite"><p class="eyebrow" id="ingredient-type">RADIANCE / 01</p><h3 id="ingredient-title">Vitamin C</h3><p id="ingredient-copy">A bright, golden visual note in the AURELLE story — inspired by the clarity and energy of first light.</p></div>
+          <div class="ingredient-foot"><span>CONCEPTUAL INGREDIENT STORY</span><span id="ingredient-count">01 — 03</span></div>
+        </div>
+      </div>
+      <p class="disclaimer">Ingredient descriptions are fictional creative concepts for this design exercise, not medical or efficacy claims.</p>
+    </section>
+
+    <section class="texture-section">
+      <div class="texture-image"><div class="texture-wave"></div><div class="texture-drop"></div><div class="texture-caption">02 / THE TEXTURE</div></div>
+      <div class="texture-copy"><p class="eyebrow">TACTILE LUMINOSITY</p><h2>Fluid by nature.<br><em>Golden by design.</em></h2><p>A sensorial study in weightless movement and warm, light-catching texture. A single drop becomes a moment of stillness.</p><span class="texture-number">01.00 <i>ML / IMAGINED DROP</i></span></div>
+    </section>
+
+    <section class="design-story section-pad">
+      <div class="design-head"><p class="eyebrow">03 / THE DESIGN</p><h2>Beauty in<br><em>every detail.</em></h2></div>
+      <div class="design-composition">
+        <div class="design-bottle"><div class="design-dropper"></div><div class="design-bottle-glass"><span>AURELLE</span><small>THE RADIANCE SERUM</small><i>30 ml / 1.0 fl oz</i></div></div>
+        <div class="detail-note note-one"><span>01</span><b>SCULPTED GLASS</b><p>Weight and clarity, with a soft architectural silhouette.</p></div>
+        <div class="detail-note note-two"><span>02</span><b>CHAMPAGNE FINISH</b><p>A warm metallic accent, quietly luminous.</p></div>
+        <div class="detail-note note-three"><span>03</span><b>THE DROPPER</b><p>A considered ritual, from first touch to final drop.</p></div>
+        <div class="design-orbit"></div>
+      </div>
+    </section>
+
+    <section class="ritual section-pad">
+      <div class="ritual-header"><p class="eyebrow">THE DAILY RITUAL</p><h2>Three moments.<br><em>One luminous pause.</em></h2></div>
+      <div class="ritual-steps">
+        <article class="ritual-step"><div class="step-visual step-one"><span class="step-cap"></span><span class="step-glass"></span></div><span class="step-no">01</span><h3>Prepare</h3><p>Draw a few drops into the pipette and pause.</p></article>
+        <article class="ritual-step"><div class="step-visual step-two"><span class="step-hand"></span><span class="step-drop"></span></div><span class="step-no">02</span><h3>Apply</h3><p>Let the imagined golden texture meet your fingertips.</p></article>
+        <article class="ritual-step"><div class="step-visual step-three"><span class="step-ripple"></span><span class="step-ripple r2"></span><span class="step-ripple r3"></span></div><span class="step-no">03</span><h3>Release</h3><p>Gently smooth across skin in a moment of calm.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery section-pad">
+      <div class="gallery-header"><div><p class="eyebrow">A STUDY IN MATERIAL</p><h2>Light, held<br><em>in form.</em></h2></div><span>SELECT A FRAME TO EXPAND ↗</span></div>
+      <div class="gallery-grid">
+        <button class="gallery-tile tile-large" data-title="The silhouette"><div class="gallery-art gallery-art-one"><div class="gallery-vial"></div></div><span>01 / THE SILHOUETTE ↗</span></button>
+        <button class="gallery-tile" data-title="Liquid geometry"><div class="gallery-art gallery-art-two"><div class="gallery-sphere"></div></div><span>02 / LIQUID GEOMETRY ↗</span></button>
+        <button class="gallery-tile" data-title="Golden detail"><div class="gallery-art gallery-art-three"><div class="gallery-pipette"></div></div><span>03 / GOLDEN DETAIL ↗</span></button>
+      </div>
+    </section>
+
+    <section class="product-final section-pad" id="product">
+      <div class="final-glow"></div><p class="eyebrow">AURELLE / THE RADIANCE SERUM</p><div class="final-bottle"><div class="final-cap"></div><div class="final-neck"></div><div class="final-glass"><span>AURELLE</span><small>THE RADIANCE SERUM</small><i>30 ml / 1.0 fl oz</i></div></div>
+      <h2>Make room<br>for <em>radiance.</em></h2>
+      <p class="final-sub">A new dimension of radiance.</p>
+      <a class="final-cta" href="mailto:hello@aurelle.example?subject=The%20Radiance%20Serum">Discover AURELLE <span>↗</span></a>
+      <div class="final-meta"><span>30 ML / CONCEPT PRODUCT</span><span>DESIGNED TO INSPIRE</span></div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#top">AURELLE<span>®</span></a><span>THE ART OF LUMINOSITY</span><span>© 2026 AURELLE STUDIO</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image"><button class="lightbox-close" aria-label="Close image">×</button><div class="lightbox-art"></div><p id="lightbox-title"></p></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
